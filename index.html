@@ -252,6 +252,122 @@ opacity:1;
 transform:translateY(0);
 }
 }
+
+/* MOBILE RESPONSIVE FIX */
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+@media screen and (max-width: 768px) {
+
+  nav {
+    padding: 14px 16px;
+    gap: 8px;
+  }
+
+  nav h1 {
+    font-size: 21px;
+    white-space: nowrap;
+  }
+
+  nav div {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+  }
+
+  nav a {
+    margin-left: 0;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+
+  .hero {
+    min-height: 85vh;
+    height: auto;
+    padding: 120px 22px 60px;
+    background-position: center;
+  }
+
+  .hero h1 {
+    font-size: 38px;
+    line-height: 1.2;
+  }
+
+  .section {
+    padding: 55px 20px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .card {
+    width: 100%;
+    padding: 25px 22px;
+  }
+
+  .card p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .img,
+  .img img {
+    width: 100%;
+  }
+
+  .img img {
+    height: auto;
+    display: block;
+  }
+
+  .events {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .event {
+    padding: 22px 15px;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .gallery img {
+    height: 140px;
+  }
+
+  footer {
+    padding: 40px 22px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  footer > div {
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 380px) {
+  nav h1 {
+    font-size: 19px;
+  }
+
+  nav a {
+    font-size: 11px;
+  }
+
+  .hero h1 {
+    font-size: 33px;
+  }
+}
+
 </style>
 </head>
 
